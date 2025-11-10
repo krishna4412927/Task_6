@@ -1,0 +1,2 @@
+Python is great! It is widely used in data science.
+Many developers love Python.
